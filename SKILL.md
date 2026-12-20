@@ -44,4 +44,4 @@ python3 scripts/package_book.py --output ../千问办公绿皮书_完整资料�
 
 ## 验证范围
 
-`scripts/verify_book.py` 检查结构、图片引用、内嵌下载以及两套模拟数据；不代表千问办公账号功能实测。`scripts/package_book.py` 检查压缩包内容和完整性；不创建 GitHub 仓库、不自动发送消息、不购买服务。完成时说明真实完成的检查，以及影响读者使用的未验证事项。
+`scripts/verify_book.py` 检查结构、图片引用、内嵌下载以及三组模拟数据；不代表千问办公账号功能实测。`scripts/package_book.py` 检查压缩包内容和完整性；不创建 GitHub 仓库、不自动发送消息、不购买服务。完成时说明真实完成的检查，以及影响读者使用的未验证事项。

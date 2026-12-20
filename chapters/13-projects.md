@@ -67,4 +67,4 @@
 
 保留交付物和核对方法，替换模拟材料。先确认资料允许在所选账号与模型中使用；为原文件留副本；先小批量做一份；请实际使用者看能否照着做。等一份成品通过，再考虑做成技能或定时任务。
 
-这四个练习主要使用整理、写作与表格处理能力。千问办公的官方 [内容生成](https://learn.qwenwork.cn/docs/tasks/content-generation.html) 和 [数据分析](https://learn.qwenwork.cn/docs/tasks/data-analysis.html) 页面说明了对应能力方向；本篇的业务规则、素材和答案全部由本书为教学原创编写。
+这四个练习主要使用整理、写作与表格处理能力。千问办公的官方 [人机共创](https://docs.qwenwork.cn/web/co-editing) 和 [表格与文档技能](https://docs.qwenwork.cn/features/skills) 页面说明了对应能力方向；本篇的业务规则、素材和答案全部由本书为教学原创编写。

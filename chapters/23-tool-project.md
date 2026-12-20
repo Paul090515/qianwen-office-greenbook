@@ -78,7 +78,7 @@ T003和T007从未借出，三个日期格都为空；T005和T008已有实际归�
 
 交接清单可以这样写：原始CSV保持不变；汇总采用2026-11-01时点；两条合计已核对；T001、T009待负责人复核；工具完好情况和联系人未提供；下一次更新前需核实新增借还记录。把文件名、用途和状态一起写下，比只发一个“最新版”文件更清楚。
 
-千问办公官方说明支持在任务中加入文件、分析数据并生成多类交付物；实际可用格式和入口以当前账号与工作台为准。[文件任务流程](https://docs.qwenwork.cn/getting-started/basic-workflow) · [数据分析示例](https://learn.qwenwork.cn/docs/tasks/data-analysis.html)
+千问办公官方说明支持在任务中加入文件、分析数据并生成多类交付物；实际可用格式和入口以当前账号与工作台为准。[文件任务流程](https://docs.qwenwork.cn/getting-started/basic-workflow) · [表格与文档技能](https://docs.qwenwork.cn/features/skills)
 
 ### 交出去之前，做五个小检查
 

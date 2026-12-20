@@ -22,6 +22,12 @@
 4. 追问任一数字如何得出。例如要求列出每月纳入哪些报名记录、退款如何扣除。拿计算器或表格复核总和。
 5. 确认口径和数字后，再要求生成带单位、标题、数据标签的图表或可编辑 Excel 分析结果。
 
+### 选中表格内容后交给 AI 统一处理
+
+这份 CSV 是本地练习文件，可在任务中作为附件分析。若你打开的是千问办公 AI 表格，则操作对象不同：先确认表格和视图，再选中要处理的行或某一字段，点「让千问办公修改」，检查引用范围后写规则并发送，最后回原表核对对应单元格。比如选中“跟进备注”字段，要求整理为“当前进展、下一步、预计时间”，保留原事实，不补空白。AI 表格会修改原表对应内容；本地 Excel 附件应先核对分析结果与文件，再另行确认生成或保存的成品。
+
+[网页端人机共创](https://docs.qwenwork.cn/web/co-editing) · [桌面端人机共创](https://docs.qwenwork.cn/desktop/co-editing) · [资料空间](https://docs.qwenwork.cn/web/materials)
+
 ### 可复制提示词
 
 ```text
@@ -56,6 +62,4 @@
 
 ### 这份表下次还能怎样用
 
-“先查数据，再定口径，再算数，最后做图”是可靠的顺序。官方说明支持分析本地文件、在线文件、制作可视化报告和处理 Excel；分析结果仍要用原表抽查。
-
-官方资料：[分析数据](https://learn.qwenwork.cn/docs/tasks/data-analysis.html) · [技能：xlsx](https://docs.qwenwork.cn/features/skills) · [生成内容：Excel 示例](https://learn.qwenwork.cn/docs/tasks/content-generation.html)
+下次收到另一张报名表，先问退款归哪一个月，取消行怎么算。让助手只算其中一个月，自己抽两条重算，口径相同再做整张表。要交 Excel 时，打开下载的工作簿核对原始行数和合计公式。只有对话里的表格时，先要求实际的 .xlsx 文件。[表格技能](https://docs.qwenwork.cn/features/skills) · [人机共创](https://docs.qwenwork.cn/desktop/co-editing)

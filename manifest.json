@@ -1,14 +1,14 @@
 {
-  "version": "2.0",
-  "date": "2026-10-24",
-  "chapters": 23,
+  "version": "2.1",
+  "date": "2026-12-20",
+  "chapters": 24,
   "coverIcon": "assets/qwenwork-icon.png",
-  "contentsEntries": 23,
-  "hanCharacters": 40980,
-  "figures": 26,
-  "prompts": 33,
-  "sourceUrls": 42,
-  "htmlBytes": 1346091,
+  "contentsEntries": 24,
+  "hanCharacters": 42155,
+  "figures": 27,
+  "prompts": 36,
+  "sourceUrls": 41,
+  "htmlBytes": 1376918,
   "sections": [
     {
       "title": "今天要交的东西",
@@ -124,6 +124,11 @@
       "title": "登录与常用词",
       "id": "task-23",
       "file": "16-desk-reference.md"
+    },
+    {
+      "title": "把改期消息变成一张行动表",
+      "id": "task-24",
+      "file": "25-change-log.md"
     }
   ]
 }

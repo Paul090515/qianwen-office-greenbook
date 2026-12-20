@@ -1,7 +1,7 @@
 {
-  "version": "2.0",
-  "checkedAt": "2026-10-24",
-  "edition": "第二版 · 原创教学版",
+  "version": "2.1",
+  "checkedAt": "2026-12-20",
+  "edition": "2.1 版 · 十二月修订",
   "chapters": [
     {
       "file": "01-choose.md",
@@ -12,7 +12,7 @@
     {
       "file": "17-entry.md",
       "title": "找到适合自己的入口",
-      "subtitle": "网页 电脑与钉钉怎样选",
+      "subtitle": "网页、电脑、手机与钉钉",
       "group": "先把第一件事做稳"
     },
     {
@@ -24,13 +24,13 @@
     {
       "file": "18-observe.md",
       "title": "看懂助手正在做什么",
-      "subtitle": "分清准备执行与实际完成",
+      "subtitle": "任务进度与中途补充",
       "group": "先把第一件事做稳"
     },
     {
       "file": "19-materials.md",
       "title": "把材料交清楚",
-      "subtitle": "版本 冲突与实际读取范围",
+      "subtitle": "资料空间、版本与实际读取范围",
       "group": "先把第一件事做稳"
     },
     {
@@ -84,7 +84,7 @@
     {
       "file": "09-reuse.md",
       "title": "同一件事下次少说一点",
-      "subtitle": "保存公告方法与协作偏好",
+      "subtitle": "技能、应用与个人记忆",
       "group": "把一次工作变成可靠方法"
     },
     {
@@ -96,7 +96,7 @@
     {
       "file": "11-schedules-im.md",
       "title": "让重复小事按时开始",
-      "subtitle": "定时简报和聊天入口",
+      "subtitle": "定时、事件触发与聊天入口",
       "group": "把一次工作变成可靠方法"
     },
     {
@@ -138,7 +138,13 @@
     {
       "file": "16-desk-reference.md",
       "title": "登录与常用词",
-      "subtitle": "三种入口 文件格式和官方资料",
+      "subtitle": "登录、文件格式和官方资料",
+      "group": "随手查与继续练习"
+    },
+    {
+      "file": "25-change-log.md",
+      "title": "把改期消息变成一张行动表",
+      "subtitle": "协作空间与个人练习",
       "group": "随手查与继续练习"
     }
   ]

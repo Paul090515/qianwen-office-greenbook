@@ -63,7 +63,7 @@
 如果某种格式未实际生成，请如实说明，并保留已经完成的其他产物。
 ```
 
-千问办公支持通过任务生成多种交付物；具体工作台和导出路径仍需按当前入口核对。[任务流程](https://docs.qwenwork.cn/getting-started/basic-workflow) · [写作工作台](https://docs.qwenwork.cn/workspaces/writing) · [幻灯片工作台](https://docs.qwenwork.cn/workspaces/slides)
+千问办公支持通过任务生成多种交付物；具体工作台和导出路径仍需按当前入口核对。[任务流程](https://docs.qwenwork.cn/getting-started/basic-workflow) · [本地文档和演示修改](https://docs.qwenwork.cn/desktop/co-editing)
 
 ### 中途停下，留一份能继续的交接摘要
 

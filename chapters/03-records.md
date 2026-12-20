@@ -31,7 +31,7 @@
 组织者：目前没有决定，先不要对外说。
 ```
 
-在网页端新建任务，把材料直接粘贴，或者保存为文字文件后添加。用附件整理内容是官方 Web 任务流程支持的用法；如果要读取钉钉 AI 听记、创建钉钉待办，还需要相应可用能力和授权，不能把粘贴文字与自动接入混为一谈。[Web 端流程](https://docs.qwenwork.cn/getting-started/basic-workflow) · [钉钉集成示例](https://learn.qwenwork.cn/docs/tasks/dingtalk-integration.html)
+在网页端新建任务，直接粘贴模拟记录，或把它存成文字文件后添加。要引用真实的钉钉 AI 听记，可在企业协作空间检查钉钉身份、原资料权限和处理状态。只练习本题无需接入真实群聊。[网页端任务流程](https://docs.qwenwork.cn/getting-started/basic-workflow) · [协作空间的数据源](https://docs.qwenwork.cn/web/collaboration)
 
 ### 可以复制的整理要求
 

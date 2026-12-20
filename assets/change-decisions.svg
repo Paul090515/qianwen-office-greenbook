@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="500" viewBox="0 0 460 500" role="img" aria-labelledby="title desc">
+<title id="title">改时间，哪些跟着变？</title>
+<desc id="desc">从 M01 的原安排到 M03 确认的下午时段，日期和地点不变。M02 与 M06 都只是建议。</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;fill:#173b2b;font-size:21px}.label{font-size:17px;fill:#496458}.bold{font-weight:650}.title{font-size:27px;font-weight:750}.white{fill:#fff}.num{font-variant-numeric:tabular-nums}
+</style>
+<rect width="460" height="500" rx="16" fill="#f3f7ef"/>
+<text x="25" y="44" class="title">改时间，哪些跟着变？</text>
+<text x="26" y="77" class="label">读书会改期练习　/　按字段核对</text>
+<rect x="22" y="102" width="416" height="104" rx="12" fill="#fff" stroke="#ceded2"/>
+<text x="42" y="135" class="label">M01　原定于 1 月 9 日</text>
+<text x="42" y="177" class="num bold">10:00 – 11:30</text>
+<text x="278" y="177">一楼阅览室</text>
+<path d="M108 207v45m-8-9 8 9 8-9" stroke="#196342" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="146" y="236" class="label">M03　统筹确认改到下午</text>
+<rect x="22" y="265" width="416" height="108" rx="12" fill="#145238"/>
+<text x="42" y="301" class="white" style="font-size:17px">现行安排　1 月 9 日</text>
+<text x="42" y="344" class="num bold white" style="font-size:23px">14:00 – 15:30</text>
+<text x="278" y="344" class="white">一楼阅览室</text>
+<path d="M42 354H192" stroke="#e2cc84" stroke-width="3"/>
+<text x="25" y="416" class="bold">未采纳的两条建议</text>
+<text x="25" y="457" class="label">M02　换到二楼</text>
+<text x="240" y="457" class="label">M06　改到周日</text>
+</svg>

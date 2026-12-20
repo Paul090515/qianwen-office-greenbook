@@ -115,6 +115,39 @@ def verify_tools(root):
         require(answer.get(key) == value, f"工具答案不匹配：{key}；文件值={answer.get(key)!r}，复算值={value!r}")
 
 
+def verify_changes(root):
+    rows = csv_rows(root / "practice/改期消息练习.csv")
+    answer = read_json(root / "practice/改期消息核对答案.json")
+    require([r["编号"] for r in rows] == [f"M{i:02}" for i in range(1, 7)], "消息编号缺失、重复或顺序错误")
+    schedule, sources, ideas, actions = {}, {}, [], []
+    chapter = (root / "chapters/25-change-log.md").read_text(encoding="utf-8")
+    for r in rows:
+        key, kind = r["编号"], r["性质"]
+        require(f'| {key} | {r["发言人"]} · {kind} | {r["消息原文"]} |' in chapter, f"消息与正文不符：{key}")
+        if kind == "确认":
+            require(r["发言人"] == "统筹", f"无权确认活动安排：{key}")
+            for field in ("活动日期", "开始", "结束", "地点"):
+                if r[field]:
+                    schedule[field] = r[field]
+                    sources[field] = key
+        elif kind == "建议":
+            ideas.append(key)
+        elif kind in ("提问", "认领"):
+            owner = r["发言人"] if kind == "认领" else "待确认"
+            due = date.fromisoformat(r["截止日期"])
+            action = {"事项": r["事项"], "负责人": owner, "截止": r["截止日期"] + " " + r["截止时间"], "依据": key}
+            require(f'| {r["事项"]} | {owner} | {due.month} 月 {due.day} 日 {r["截止时间"]} 前 | {key} |' in chapter,
+                    f"行动表与正文不符：{key}")
+            actions.append(action)
+        else:
+            raise ValueError(f"未知消息性质：{key}")
+    day = date.fromisoformat(schedule["活动日期"])
+    current = f'{day.year} 年 {day.month} 月 {day.day} 日星期{"一二三四五六日"[day.weekday()]} {schedule["开始"]} 至 {schedule["结束"]}，青禾社区{schedule["地点"]}'
+    require(current in chapter, "活动安排与正文不符")
+    expected = {"现行安排": schedule, "安排依据": sources, "未采纳建议": ideas, "行动表": actions}
+    require(answer == expected, f"改期消息核对答案不符，复算结果为 {expected}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("project", nargs="?", type=Path, default=Path(__file__).resolve().parent.parent)
@@ -160,13 +193,16 @@ def main():
         "核对答案.json": root / "practice/核对答案.json",
         "工具借还练习.csv": root / "practice/工具借还练习.csv",
         "工具借还核对答案.json": root / "practice/工具借还核对答案.json",
+        "改期消息练习.csv": root / "practice/改期消息练习.csv",
+        "改期消息核对答案.json": root / "practice/改期消息核对答案.json",
     }
     for name, path in downloads.items():
         require(path.is_file(), f"缺少核对材料：{path}")
         require(embedded(parsed, name) == path.read_bytes(), f"HTML 内嵌下载与源文件不一致：{name}")
     verify_registration(root)
     verify_tools(root)
-    print(f"通过：{len(sections)} 章，{len(links)} 幅正文图，封面图 1 幅；目录、图片、双 HTML、5 项内嵌下载及两组练习答案均匹配。")
+    verify_changes(root)
+    print(f"通过：{len(sections)} 章，{len(links)} 幅正文图，封面图 1 幅；目录、图片、双 HTML、7 项内嵌下载及三组练习答案均匹配。")
 
 
 if __name__ == "__main__":

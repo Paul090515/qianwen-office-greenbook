@@ -35,6 +35,7 @@ def main():
         "图片来源.md", "manifest.json", "sources.json", "README.md",
         "practice/活动报名练习.csv", "practice/核对答案.json",
         "practice/工具借还练习.csv", "practice/工具借还核对答案.json",
+        "practice/改期消息练习.csv", "practice/改期消息核对答案.json",
     ]
     cover = json.loads(manifest_path.read_text(encoding="utf-8")).get("coverIcon")
     files += images
@@ -53,7 +54,7 @@ def main():
         require(source.is_file(), f"打包所需文件缺失：{name}")
     readme = (root / "README.md").read_text(encoding="utf-8")
     if "SKILL.md" in readme or re.search(r"(?im)^# .*skill\b", readme) or "技能说明" in readme:
-        replacement = f"# 千问办公绿皮书 {version}\n\n阅读请打开 `index.html` 或 `千问办公绿皮书.html`；编辑请使用 `千问办公绿皮书.md`，并保留 `assets/` 配图。两组练习 CSV 与核对答案位于 `practice/`。本书案例和练习均为模拟内容。\n"
+        replacement = f"# 千问办公绿皮书 {version}\n\n阅读请打开 `index.html` 或 `千问办公绿皮书.html`；编辑请使用 `千问办公绿皮书.md`，并保留 `assets/` 配图。三组练习 CSV 与核对答案位于 `practice/`。本书案例和练习均为模拟内容。\n"
     else:
         replacement = None
     output.parent.mkdir(parents=True, exist_ok=True)

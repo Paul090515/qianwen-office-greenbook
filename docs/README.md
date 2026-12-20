@@ -57,7 +57,7 @@ python3 scripts/package_book.py --output ../千问办公绿皮书_完整资料�
 
 ### 维护在线版
 
-GitHub Pages 仍从 `main` 根目录发布。先在 `docs/` 中完成构建和核验，再将 `index.html`、`千问办公绿皮书.html` 和 `manifest.json` 同步到仓库根目录。根目录的中文 Markdown 使用 `docs/assets/` 引图，资料包内继续用 `assets/`。四种下载包放在根目录，旧版阅读包保留原名。提交前对照首页链接检查版本和文件名。
+GitHub Pages 仍从 `main` 根目录发布。先在 `docs/` 中完成构建和核验，再把两份 HTML、合并文稿和 `manifest.json` 同步到仓库根目录。将根目录合并文稿中的图片路径和清单中的 `coverIcon` 改为以 `docs/assets/` 开头。源稿目录和资料包内继续用 `assets/`。四种下载包放在根目录，旧版阅读包保留原名。提交前对照首页链接检查版本和文件名。
 
 ## 配套资料
 

@@ -50,14 +50,14 @@
 ```sh
 node scripts/build.mjs
 python3 scripts/verify_book.py
-python3 scripts/package_book.py --output ../千问办公绿皮书_完整资料包.zip
+python3 scripts/package_book.py --output ./千问办公绿皮书_完整资料包.zip
 ```
 
 三个脚本也接受项目目录作为位置参数。构建不改写分章原稿；核验会检查目录、图片、内嵌下载及三组模拟数据；打包只输出供读者使用的材料，默认拒绝覆盖已有ZIP。结构检查不代替实际浏览器排版检查或产品账号实测。
 
 ### 维护在线版
 
-GitHub Pages 仍从 `main` 根目录发布。先在 `docs/` 中完成构建和核验，再把两份 HTML、合并文稿和 `manifest.json` 同步到仓库根目录。将根目录合并文稿中的图片路径和清单中的 `coverIcon` 改为以 `docs/assets/` 开头。源稿目录和资料包内继续用 `assets/`。四种下载包放在根目录，旧版阅读包保留原名。提交前对照首页链接检查版本和文件名。
+GitHub Pages 从 `main` 分支的 `/docs` 目录发布。请在 `docs/` 中构建并核验书稿，把核验过的下载包也放在这里，保留旧版资料包的文件名。公开阅读和下载网址保持不变，网址中无需添加 `docs/`。发布后打开在线阅读页，逐一检查首页的下载链接。
 
 ## 配套资料
 

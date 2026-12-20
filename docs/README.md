@@ -45,7 +45,7 @@
 
 ## 重新构建与检查
 
-在项目副本中运行。要求 Node.js 20以上、Python 3.9以上；构建唯一依赖为已锁定版本的 `marked`。有可用依赖环境就复用，否则先运行 `npm install --ignore-scripts`。
+在源稿目录内运行下方命令。从 GitHub 克隆后先进入 `docs/`，从 Skill 包解压后直接进入 `qianwen-office-greenbook/`。要求 Node.js 20以上、Python 3.9以上；构建唯一依赖为已锁定版本的 `marked`。有可用依赖环境就复用，否则先运行 `npm install --ignore-scripts`。
 
 ```sh
 node scripts/build.mjs
@@ -54,6 +54,10 @@ python3 scripts/package_book.py --output ../千问办公绿皮书_完整资料�
 ```
 
 三个脚本也接受项目目录作为位置参数。构建不改写分章原稿；核验会检查目录、图片、内嵌下载及三组模拟数据；打包只输出供读者使用的材料，默认拒绝覆盖已有ZIP。结构检查不代替实际浏览器排版检查或产品账号实测。
+
+### 维护在线版
+
+GitHub Pages 仍从 `main` 根目录发布。先在 `docs/` 中完成构建和核验，再将 `index.html`、`千问办公绿皮书.html` 和 `manifest.json` 同步到仓库根目录。根目录的中文 Markdown 使用 `docs/assets/` 引图，资料包内继续用 `assets/`。四种下载包放在根目录，旧版阅读包保留原名。提交前对照首页链接检查版本和文件名。
 
 ## 配套资料
 
